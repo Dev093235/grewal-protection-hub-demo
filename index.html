@@ -233,6 +233,10 @@ footer .footerBrand{color:#f4e1ba}
 .photo img.is-changing{opacity:.15}
 @media(max-width:560px){.heroSlideLabel{right:14px;bottom:12px;font-size:8px;padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){.photo img{animation:none}.heroSlideshow{transition:none}}
+
+.heroSlideLabel{pointer-events:none}
+.heroSlideshow{cursor:pointer}
+.heroSlideshow:focus-visible{outline:3px solid #e8c88f;outline-offset:-5px}
 </style>
 </head>
 <body>
@@ -397,10 +401,24 @@ function showHeroSlide(index){
 }
 showHeroSlide(0);
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
- setInterval(()=>{heroSlide.classList.add('changing');heroIndex=(heroIndex+1)%heroSlides.length;setTimeout(()=>showHeroSlide(heroIndex),650)},5200);
+ setInterval(()=>{heroSlide.classList.add('changing');heroIndex=(heroIndex+1)%heroSlides.length;setTimeout(()=>showHeroSlide(heroIndex),180)},1000);
 }
 /* If a remote model photo fails, show a designed dark fallback instead of broken-image chrome. */
 document.querySelectorAll('.photo img').forEach(img=>{
  img.addEventListener('error',()=>{img.style.display='none';img.parentElement.style.background='radial-gradient(ellipse at 50% 75%,#303947,#11151b 65%,#080a0e)';img.parentElement.classList.add('imageUnavailable')},{once:true});
 });
+
+/* Tapping the rotating hero car jumps to that exact car's showroom card. */
+heroSlide.setAttribute('role','link');
+heroSlide.setAttribute('tabindex','0');
+heroSlide.setAttribute('aria-label','Open this car in the sample showroom');
+function openHeroCar(){
+ const card=document.querySelectorAll('.car')[heroIndex];
+ if(!card)return;
+ card.scrollIntoView({behavior:'smooth',block:'center'});
+ const trigger=card.querySelector('[data-gallery]');
+ if(trigger) setTimeout(()=>trigger.click(),450);
+}
+heroSlide.addEventListener('click',openHeroCar);
+heroSlide.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openHeroCar()}});
 </script></body></html>
