@@ -179,6 +179,47 @@ body.gallery-open{overflow:hidden}
 .logoViewerPanel img{display:block;width:min(100%,440px);max-height:72vh;object-fit:contain;border-radius:18px;background:#0b0d10;box-shadow:0 15px 45px #0009}
 .logoViewerClose{position:absolute;right:12px;top:12px;width:42px;height:42px;border:1px solid #d9b77a88;border-radius:50%;background:#17191d;color:#f4dfb8;font-size:25px;cursor:pointer;z-index:1}
 @media(max-width:560px){.logoViewer{padding:12px}.logoViewerPanel{padding:18px;border-radius:18px}}
+
+/* Full-site midnight luxury theme: remove remaining white surfaces */
+:root{--paper:#0b0d10;--ink:#f4f0e8;--muted:#aeb4bd;--line:#30343b}
+html,body{background:#0b0d10!important;color:#f4f0e8}
+body{background:radial-gradient(ellipse at 50% 0%,#202127 0,#0b0d10 48rem)!important}
+main{background:transparent}
+.section{background:linear-gradient(180deg,#111419 0%,#0c0f13 100%);color:#f5f1e9;border-top:1px solid #ffffff0a}
+.section:nth-of-type(even){background:linear-gradient(145deg,#15181e,#0b0d10 72% )}
+.section h2,.section h3,.section .head h2{color:#f7f1e5}
+.section .muted,.section p.muted{color:#b5bbc4}
+.kicker{color:#d9b77a!important}
+.proof{background:linear-gradient(100deg,#181b21,#101318)!important;border-block:1px solid #d9b77a33;box-shadow:0 12px 35px #0005}
+.proofGrid strong{color:#f4e4c6}.proofGrid span{color:#aeb5bf}
+.showroomIntro{background:linear-gradient(100deg,#171a20,#0d1014)!important}
+#sell.section,#loan.section,.contact.section{background:radial-gradient(ellipse at 85% 15%,#242329 0,#111419 42%,#0b0d10 100%)!important;color:#f5f1e9}
+#sell .split>div,#loan .split>div,.contact .split>div{color:#f5f1e9}
+#sell .muted,#loan .muted,.contact .muted{color:#b5bbc4}
+.form{background:linear-gradient(145deg,#1d2229,#11151a)!important;border:1px solid #d9b77a55!important;color:#f5f1e9;box-shadow:0 22px 60px #0007!important}
+.form h3{color:#f7e8c9}.form .muted{color:#aeb5bf}
+.field label{color:#e0d7c6!important}
+.field input,.field textarea,.field select{background:#0b0e12!important;color:#f6f1e8!important;border:1px solid #414750!important}
+.field input::placeholder,.field textarea::placeholder{color:#7f8995}
+.field input:focus,.field textarea:focus,.field select:focus{background:#11161c!important;border-color:#d9b77a!important;outline:2px solid #d9b77a33}
+.formStatus{background:#173326;color:#b9f0ca;border:1px solid #2e8050}
+.filter{background:#171b21!important;border:1px solid #3a414b!important;color:#e9e4da!important}
+.filter.active{background:linear-gradient(135deg,#d9b77a,#98713b)!important;color:#101216!important;border-color:#d9b77a!important}
+.filter:hover{border-color:#d9b77a!important}
+.notice{background:#1b1b19!important;border:1px solid #8b7046!important;color:#e6d4b1!important}
+.car{background:#11151b!important;border-color:#343a43!important}
+.contactBox{background:linear-gradient(145deg,#202329,#101318)!important;border:1px solid #d9b77a66!important;color:#f5e6c9}
+.contactBox .row{border-color:#ffffff20}
+.contactBox .row span{color:#aeb5bf}
+.contactBox .row b{color:#fff}
+footer{background:#080a0d!important;border-top:1px solid #d9b77a55!important;color:#b9c0c9}
+footer .footerBrand{color:#f4e1ba}
+.backTop{background:#171a20;border-color:#d9b77a;color:#f1d7a6}
+@media(max-width:560px){
+ .section{background:linear-gradient(180deg,#111419,#0b0d10)}
+ .proofGrid div{border-left-color:#d9b77a}
+ .form{padding:22px}
+}
 </style>
 </head>
 <body>
