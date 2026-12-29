@@ -254,6 +254,11 @@ footer .footerBrand{color:#f4e1ba}
 .photo img{transition:opacity .28s ease,transform .8s ease}
 .photo img.is-changing{opacity:.12;transform:scale(1.025)}
 .photo.imageUnavailable{background:radial-gradient(ellipse at 50% 75%,#303947,#11151b 65%,#080a0e)}
+
+/* Clear named angle controls in the enlarged gallery */
+.galleryDots{display:flex;flex-wrap:wrap;gap:7px}
+.galleryDots button{width:auto;height:auto;min-width:48px;padding:8px 10px;border:1px solid #d9b77a66;border-radius:99px;background:#171b21;color:#d7dce3;font-size:9px;font-weight:900;letter-spacing:.08em}
+.galleryDots button.active{background:#d9b77a;color:#111;border-color:#f1d6a4;transform:translateY(-1px)}
 </style>
 </head>
 <body>
@@ -343,7 +348,7 @@ function paintGallery(){
  galleryImage.alt=galleryNames[activeGallery]+' · '+galleryAngleLabels[activePhoto]+' view';
  galleryTitle.textContent=galleryNames[activeGallery];
  galleryCount.textContent=galleryAngleLabels[activePhoto]+' view · '+(activePhoto+1)+' of '+set.length;
- galleryDots.innerHTML=set.map((_,i)=>'<button type="button" aria-label="Show '+galleryAngleLabels[i]+' view" class="'+(i===activePhoto?'active':'')+'" data-photo="'+i+'"></button>').join('');
+ galleryDots.innerHTML=set.map((_,i)=>'<button type="button" aria-label="Show '+galleryAngleLabels[i]+' view" class="'+(i===activePhoto?'active':'')+'" data-photo="'+i+'">'+['FRONT','REAR','LEFT','RIGHT'][i]+'</button>').join('');
  galleryDots.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{activePhoto=Number(b.dataset.photo);paintGallery()}));
 }
 function openGallery(index,trigger){activeGallery=index;activePhoto=0;lastGalleryTrigger=trigger;paintGallery();galleryModal.hidden=false;document.body.classList.add('gallery-open');document.querySelector('.galleryClose').focus()}
@@ -480,10 +485,7 @@ showHeroSlide(0);
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
  setInterval(()=>{heroSlide.classList.add('changing');heroIndex=(heroIndex+1)%heroSlides.length;setTimeout(()=>showHeroSlide(heroIndex),180)},1000);
 }
-/* If a remote model photo fails, show a designed dark fallback instead of broken-image chrome. */
-document.querySelectorAll('.photo img').forEach(img=>{
- img.addEventListener('error',()=>{img.style.display='none';img.parentElement.style.background='radial-gradient(ellipse at 50% 75%,#303947,#11151b 65%,#080a0e)';img.parentElement.classList.add('imageUnavailable')},{once:true});
-});
+/* Failed image angles are handled by the per-car four-angle rotation handler below. */
 
 /* Tapping the rotating hero car jumps to that exact car's showroom card. */
 heroSlide.setAttribute('role','link');
