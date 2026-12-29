@@ -198,17 +198,17 @@ send('sellForm',d=>'Hello Grewal Protection Hub, I want to sell my car.\nName: '
 send('loanForm',d=>'Hello Grewal Protection Hub, I want information about car loan assistance.\nName: '+d.get('name')+'\nMobile: '+d.get('phone')+'\nCity/State: '+d.get('city')+'\nCar: '+(d.get('car')||'Not decided')+'\nMessage: '+(d.get('message')||'Please contact me.'));
 // Accessible swipeable multi-angle sample photo gallery.
 const gallerySets = [
- ["https://images.livemint.com/img/2021/02/24/original/50971844207_e9d55edf9c_k_1614145922419_1614145930643.jpg","https://static-cdn.cars24.com/prod/vehicles/maruti-suzuki/swift/10001210768-46ce54cb22de4634a715e30a0609a8da-exteriorerior-5-Uv2KGMIO1qVleW60.jpg?dpr=3&format=auto&optimize=low&quality=50&w=640"],
- ["https://cdni.autocarindia.com/Utils/ImageResizer.ashx?c=1&h=795&n=https%3A%2F%2Fcdni.autocarindia.com%2FExtraImages%2F20200601052333_Hyundai-Creta-diesel-2020-front-action.jpg&w=1200","https://images.prd.kavak.io/images/482454/EXTERIOR-backSideCopilot-1769472744390.jpeg"],
- ["https://imgd.aeplcdn.com/1280x720/n/cw/ec/145133/mahindra-thar-left-front-three-quarter0.jpeg?isig=0&wm=0","https://carfinderassets.s3.ap-south-1.amazonaws.com/carFinder/cars/1774958196950-car-photo-7.webp"],
- ["https://cdni.autocarindia.com/ExtraImages/20200724042713_Tata-Nexon-FL-front-tracking.jpg","https://www.team-bhp.com/sites/default/files/styles/amp_high_res/public/2023_tata_nexon_facelift_exterior_06.jpg"],
- ["https://www.carkeys.co.uk/media/23033/g30-2.jpg?mode=max&width=1020","https://www.carscoops.com/wp-content/uploads/2018/10/60d04361-2019-bmw-3-series-unveiled-paris-148.jpg"],
- ["https://cdn-s3.autocarindia.com/legacy/cdni/ExtraImages/20180621103113_Merc-C-300d-front-action.jpg?q=75&w=728","https://img.autoabc.lv/Mercedes-C-klase/Mercedes-C-klase_2018_Sedans_265615518.jpg"]
+ ["https://images.livemint.com/img/2021/02/24/original/50971844207_e9d55edf9c_k_1614145922419_1614145930643.jpg"],
+ ["https://cdni.autocarindia.com/Utils/ImageResizer.ashx?c=1&h=795&n=https%3A%2F%2Fcdni.autocarindia.com%2FExtraImages%2F20200601052333_Hyundai-Creta-diesel-2020-front-action.jpg&w=1200"],
+ ["https://imgd.aeplcdn.com/1280x720/n/cw/ec/145133/mahindra-thar-left-front-three-quarter0.jpeg?isig=0&wm=0"],
+ ["https://cdni.autocarindia.com/ExtraImages/20200724042713_Tata-Nexon-FL-front-tracking.jpg"],
+ ["https://www.carkeys.co.uk/media/23033/g30-2.jpg?mode=max&width=1020"],
+ ["https://cdn-s3.autocarindia.com/legacy/cdni/ExtraImages/20180621103113_Merc-C-300d-front-action.jpg?q=75&w=728"]
 ];
 const galleryModal=document.getElementById('galleryModal'), galleryImage=document.getElementById('galleryImage'), galleryTitle=document.getElementById('galleryTitle'), galleryCount=document.getElementById('galleryCount'), galleryDots=document.getElementById('galleryDots');
 let activeGallery=0,activePhoto=0,lastGalleryTrigger=null,touchStartX=0;
 const galleryNames=['Maruti Swift','Hyundai Creta','Mahindra Thar','Tata Nexon','BMW 3 Series','Mercedes-Benz C-Class'];
-function paintGallery(){const set=gallerySets[activeGallery];galleryImage.src=set[activePhoto];galleryImage.alt=galleryNames[activeGallery]+' '+(activePhoto===0?'front view':'rear or side view')+' reference photo';galleryTitle.textContent=galleryNames[activeGallery];galleryCount.textContent=(activePhoto===0?'Front / road view':'Rear / side view')+' · '+(activePhoto+1)+' of '+set.length;galleryDots.innerHTML=set.map((_,i)=>'<button type="button" aria-label="Show photo '+(i+1)+'" class="'+(i===activePhoto?'active':'')+'" data-photo="'+i+'"></button>').join('');galleryDots.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{activePhoto=Number(b.dataset.photo);paintGallery()}))}
+function paintGallery(){const set=gallerySets[activeGallery];galleryImage.src=set[activePhoto];galleryImage.alt=galleryNames[activeGallery]+' '+(activePhoto===0?'front view':'rear or side view')+' reference photo';galleryTitle.textContent=galleryNames[activeGallery];galleryCount.textContent='Verified model reference · '+(activePhoto+1)+' of '+set.length;galleryDots.innerHTML=set.map((_,i)=>'<button type="button" aria-label="Show photo '+(i+1)+'" class="'+(i===activePhoto?'active':'')+'" data-photo="'+i+'"></button>').join('');galleryDots.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{activePhoto=Number(b.dataset.photo);paintGallery()}))}
 function openGallery(index,trigger){activeGallery=index;activePhoto=0;lastGalleryTrigger=trigger;paintGallery();galleryModal.hidden=false;document.body.classList.add('gallery-open');document.querySelector('.galleryClose').focus()}
 function closeGallery(){galleryModal.hidden=true;document.body.classList.remove('gallery-open');if(lastGalleryTrigger)lastGalleryTrigger.focus()}
 function moveGallery(delta){activePhoto=(activePhoto+delta+gallerySets[activeGallery].length)%gallerySets[activeGallery].length;paintGallery()}
