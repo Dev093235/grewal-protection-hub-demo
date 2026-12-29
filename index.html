@@ -235,7 +235,7 @@ document.querySelectorAll('.car').forEach(card=>{
 
 // Keep Indian mobile inputs numeric and at most ten digits.
 document.querySelectorAll('input[name="phone"]').forEach(input=>{
- input.addEventListener('input',()=>{input.value=input.value.replace(/\\D/g,'').slice(0,10)});
+ input.addEventListener('input',()=>{input.value=input.value.replace(/\D/g,'').slice(0,10)});
 });
 
 // Give a clear explanation before handing the enquiry to WhatsApp.
