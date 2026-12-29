@@ -248,6 +248,12 @@ footer .footerBrand{color:#f4e1ba}
 .heroCard{position:relative;z-index:2}
 @media(max-width:900px){.heroGrid{grid-template-columns:1fr 1fr;min-height:auto}.heroGrid>div:first-child{grid-column:1/-1}.heroSlideshow{height:340px;min-height:340px}.heroCard{align-self:stretch}}
 @media(max-width:560px){.heroGrid{grid-template-columns:1fr;gap:22px;padding:48px 0}.heroGrid>div:first-child{grid-column:auto}.heroSlideshow{height:300px;min-height:300px;width:100%;order:2}.heroCard{order:3;width:100%;max-width:none}.hero h1{font-size:clamp(43px,12vw,56px)}}
+
+/* Four-angle showroom rotation labels */
+.angleBadge{position:absolute;z-index:3;left:12px;bottom:12px;padding:9px 12px;border:1px solid #d9b77a88;border-radius:99px;background:#080a0ddd;color:#f0d8a8;font-size:9px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;pointer-events:none;backdrop-filter:blur(8px)}
+.photo img{transition:opacity .28s ease,transform .8s ease}
+.photo img.is-changing{opacity:.12;transform:scale(1.025)}
+.photo.imageUnavailable{background:radial-gradient(ellipse at 50% 75%,#303947,#11151b 65%,#080a0e)}
 </style>
 </head>
 <body>
@@ -257,12 +263,12 @@ footer .footerBrand{color:#f4e1ba}
 <main id="home">
 <section class="hero"><div class="wrap heroGrid"><div><div class="eyebrow"><span class="liveDot"></span> YOUR LOCAL CAR CONNECTION · MEHAM</div><h1>Driven by trust.<br><em>Made for your</em> next move.</h1><p class="lead">From finding your next car to starting a sale or finance enquiry — make your next move with Grewal Protection Hub, Meham.</p><div class="actions"><a class="btn red" href="#cars">Explore Sample Cars ↗</a><a class="btn outline" href="https://wa.me/917428058714" target="_blank" rel="noopener">WhatsApp Us</a></div><p style="font-size:10px;color:#aaa;margin-top:18px">Owner: Surender Grewal · Meham, Haryana</p></div><div class="heroSlideshow" id="heroSlideshow" role="link" tabindex="0" aria-label="Open the displayed car in the sample showroom"><div class="heroSlideLabel" id="heroSlideLabel">Showcase · 1 / 6</div></div><aside class="heroCard"><div class="eyebrow">THE JOURNEY STARTS HERE</div><strong>Your next chapter<br>has four wheels.</strong><p>Tell us what you are looking for. We will help you start the conversation.</p><div class="stat"><span>Car buying & selling</span><b>Explore</b></div><div class="stat"><span>Loan assistance</span><b>Enquire</b></div><div class="stat"><span>Location</span><b>Meham, HR</b></div></aside></div></section><div class="proof"><div class="wrap proofGrid"><div><strong>BUY WITH CLARITY</strong><span>Explore vehicle options</span></div><div><strong>SELL WITH EASE</strong><span>Share your car details</span></div><div><strong>FINANCE ENQUIRIES</strong><span>Ask about loan assistance</span></div><div><strong>MEHAM, HARYANA</strong><span>Local point of contact</span></div></div></div>
 <section class="showroomIntro"><div class="wrap showroomIntroIn"><span>THE GREWAL EXPERIENCE</span><b>BUY SMART <i>✦</i> SELL EASY <i>✦</i> MOVE FORWARD</b><span>MEHAM · HARYANA</span></div></section><section class="section" id="cars"><div class="wrap"><div class="head"><div><div class="kicker">The sample showroom</div><h2>Good cars.<br>New possibilities.</h2><p class="muted">Explore the presentation. Every listing below is a visual demo — ask us to confirm real vehicles and details.</p></div></div><div class="filters" role="group" aria-label="Filter sample cars"><button class="filter active" type="button" aria-pressed="true" data-filter="all">All Cars</button><button class="filter" type="button" aria-pressed="false" data-filter="hatch">Hatchback</button><button class="filter" type="button" aria-pressed="false" data-filter="suv">SUV</button><button class="filter" type="button" aria-pressed="false" data-filter="premium">Premium</button></div><div class="cars">
-<article class="car" data-type="hatch"><div class="photo"><img loading="lazy" decoding="async" src="https://static.toiimg.com/thumb/resizemode-4%2Cwidth-1280%2Cheight-720%2Cmsid-81424116/81424116.jpg" alt="Sample red car"><span class="pill">HATCHBACK</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="0" aria-label="Open sample photo gallery for Maruti Swift">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Maruti Swift</h3><div class="meta">2021 · Petrol · Manual · 28,000 km</div><div class="spec"><span>Petrol</span><span>Manual</span><span>2021</span></div><div class="priceRow"><div class="price">₹4.50 L <small>sample</small></div><a class="enquire" href="#" data-car="Maruti Swift">ENQUIRE ↗</a></div></div></article>
-<article class="car" data-type="suv"><div class="photo"><img loading="lazy" decoding="async" src="https://img-ik.cars.co.za/news-site-za/images/2020/11/creta_front_01_1800x1800.jpg?tr=w-1200%2Ch-800" alt="Sample SUV"><span class="pill">SUV</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="1" aria-label="Open sample photo gallery for Hyundai Creta">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Hyundai Creta</h3><div class="meta">2020 · Diesel · Manual · 35,000 km</div><div class="spec"><span>Diesel</span><span>Manual</span><span>2020</span></div><div class="priceRow"><div class="price">₹9.50 L <small>sample</small></div><a class="enquire" href="#" data-car="Hyundai Creta">ENQUIRE ↗</a></div></div></article>
-<article class="car" data-type="suv"><div class="photo"><img loading="lazy" decoding="async" src="https://images.livemint.com/img/2022/09/12/1600x900/Mahindrathar_1662972181662_1662972187979_1662972187979.jpg" alt="Sample off-road SUV"><span class="pill">SUV</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="2" aria-label="Open sample photo gallery for Mahindra Thar">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Mahindra Thar</h3><div class="meta">2022 · Diesel · Automatic · 25,000 km</div><div class="spec"><span>Diesel</span><span>Automatic</span><span>2022</span></div><div class="priceRow"><div class="price">₹12.50 L <small>sample</small></div><a class="enquire" href="#" data-car="Mahindra Thar">ENQUIRE ↗</a></div></div></article>
-<article class="car" data-type="suv"><div class="photo"><img loading="lazy" decoding="async" src="https://imgd.aeplcdn.com/640X480/vimages/202603/4447569_123995_1_1773835053582.jpg?fit=true&qp=80" alt="Sample SUV"><span class="pill">SUV</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="3" aria-label="Open sample photo gallery for Tata Nexon">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Tata Nexon</h3><div class="meta">2022 · Petrol · Manual · 21,000 km</div><div class="spec"><span>Petrol</span><span>Manual</span><span>2022</span></div><div class="priceRow"><div class="price">₹7.25 L <small>sample</small></div><a class="enquire" href="#" data-car="Tata Nexon">ENQUIRE ↗</a></div></div></article>
-<article class="car" data-type="premium"><div class="photo"><img loading="lazy" decoding="async" src="https://drop.ndtv.com/albums/AUTO/2019-bmw-3-series/1.jpg" alt="Sample premium sedan"><span class="pill">PREMIUM</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="4" aria-label="Open sample photo gallery for BMW 3 Series">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>BMW 3 Series</h3><div class="meta">2019 · Diesel · Automatic · 42,000 km</div><div class="spec"><span>Diesel</span><span>Automatic</span><span>2019</span></div><div class="priceRow"><div class="price">₹22.00 L <small>sample</small></div><a class="enquire" href="#" data-car="BMW 3 Series">ENQUIRE ↗</a></div></div></article>
-<article class="car" data-type="premium"><div class="photo"><img loading="lazy" decoding="async" src="https://cdn-s3.autocarindia.com/legacy/cdni/ExtraImages/20180621103113_Merc-C-300d-front-action.jpg?q=75&w=728" alt="Sample luxury sedan"><span class="pill">PREMIUM</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="5" aria-label="Open sample photo gallery for Mercedes-Benz C-Class">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Mercedes-Benz C-Class</h3><div class="meta">2018 · Petrol · Automatic · 39,000 km</div><div class="spec"><span>Petrol</span><span>Automatic</span><span>2018</span></div><div class="priceRow"><div class="price">₹25.00 L <small>sample</small></div><a class="enquire" href="#" data-car="Mercedes-Benz C-Class">ENQUIRE ↗</a></div></div></article>
+<article class="car" data-type="hatch"><div class="photo"><span class="angleBadge">FRONT 3/4</span><img loading="lazy" decoding="async" src="https://imgd.aeplcdn.com/310x174/n/cw/ec/159099/swift-exterior-right-front-three-quarter-108.jpeg?isig=0&q=80" alt="Sample red car"><span class="pill">HATCHBACK</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="0" aria-label="Open sample photo gallery for Maruti Swift">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Maruti Swift</h3><div class="meta">2021 · Petrol · Manual · 28,000 km</div><div class="spec"><span>Petrol</span><span>Manual</span><span>2021</span></div><div class="priceRow"><div class="price">₹4.50 L <small>sample</small></div><a class="enquire" href="#" data-car="Maruti Swift">ENQUIRE ↗</a></div></div></article>
+<article class="car" data-type="suv"><div class="photo"><span class="angleBadge">FRONT 3/4</span><img loading="lazy" decoding="async" src="https://imgd.aeplcdn.com/310x174/n/cw/ec/53327/hyundai-creta-right-front-three-quarter31.jpeg?q=80&wm=1" alt="Sample SUV"><span class="pill">SUV</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="1" aria-label="Open sample photo gallery for Hyundai Creta">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Hyundai Creta</h3><div class="meta">2020 · Diesel · Manual · 35,000 km</div><div class="spec"><span>Diesel</span><span>Manual</span><span>2020</span></div><div class="priceRow"><div class="price">₹9.50 L <small>sample</small></div><a class="enquire" href="#" data-car="Hyundai Creta">ENQUIRE ↗</a></div></div></article>
+<article class="car" data-type="suv"><div class="photo"><span class="angleBadge">FRONT 3/4</span><img loading="lazy" decoding="async" src="https://assets.spinny.com/sp-file-system/public/2026-09-08/5d8f904464904b46908b0135127ec03a/raw/file.JPG" alt="Sample off-road SUV"><span class="pill">SUV</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="2" aria-label="Open sample photo gallery for Mahindra Thar">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Mahindra Thar</h3><div class="meta">2022 · Diesel · Automatic · 25,000 km</div><div class="spec"><span>Diesel</span><span>Automatic</span><span>2022</span></div><div class="priceRow"><div class="price">₹12.50 L <small>sample</small></div><a class="enquire" href="#" data-car="Mahindra Thar">ENQUIRE ↗</a></div></div></article>
+<article class="car" data-type="suv"><div class="photo"><span class="angleBadge">FRONT 3/4</span><img loading="lazy" decoding="async" src="https://imgd.aeplcdn.com/310x174/n/cw/ec/129729/tata-nexon-right-front-three-quarter23.jpeg?isig=0&q=80&wm=1" alt="Sample SUV"><span class="pill">SUV</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="3" aria-label="Open sample photo gallery for Tata Nexon">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Tata Nexon</h3><div class="meta">2022 · Petrol · Manual · 21,000 km</div><div class="spec"><span>Petrol</span><span>Manual</span><span>2022</span></div><div class="priceRow"><div class="price">₹7.25 L <small>sample</small></div><a class="enquire" href="#" data-car="Tata Nexon">ENQUIRE ↗</a></div></div></article>
+<article class="car" data-type="premium"><div class="photo"><span class="angleBadge">FRONT 3/4</span><img loading="lazy" decoding="async" src="https://www.vehiclesizes.com/img/100727-bmw-3-series-front-led-headlights-dual-kidney-grille-alloy-wheels.jpg" alt="Sample premium sedan"><span class="pill">PREMIUM</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="4" aria-label="Open sample photo gallery for BMW 3 Series">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>BMW 3 Series</h3><div class="meta">2019 · Diesel · Automatic · 42,000 km</div><div class="spec"><span>Diesel</span><span>Automatic</span><span>2019</span></div><div class="priceRow"><div class="price">₹22.00 L <small>sample</small></div><a class="enquire" href="#" data-car="BMW 3 Series">ENQUIRE ↗</a></div></div></article>
+<article class="car" data-type="premium"><div class="photo"><span class="angleBadge">FRONT 3/4</span><img loading="lazy" decoding="async" src="https://cdn-s3.autocarindia.com/legacy/cdni/ExtraImages/20180621103113_Merc-C-300d-front-action.jpg?q=75&w=728" alt="Sample luxury sedan"><span class="pill">PREMIUM</span><span class="sample">DEMO</span><button class="galleryOpen" type="button" data-gallery="5" aria-label="Open sample photo gallery for Mercedes-Benz C-Class">VIEW PHOTOS ↗</button></div><div class="carbody"><h3>Mercedes-Benz C-Class</h3><div class="meta">2018 · Petrol · Automatic · 39,000 km</div><div class="spec"><span>Petrol</span><span>Automatic</span><span>2018</span></div><div class="priceRow"><div class="price">₹25.00 L <small>sample</small></div><a class="enquire" href="#" data-car="Mercedes-Benz C-Class">ENQUIRE ↗</a></div></div></article>
 </div><div class="notice"><b>Sample data notice:</b> All cars, images, years, kilometres and prices are illustrative only. They are not confirmed stock, ownership, condition or current market prices. Actual details and availability must be verified directly.</div></div></section>
 <section class="section dark"><div class="wrap"><div class="kicker">How we can help</div><h2>One place to start<br>your car journey.</h2><p class="muted">A straightforward experience for buying, selling and finance enquiries.</p><div class="features"><div class="feature"><b>↗ Buying & selling</b><p>Enquire about new and pre-owned car options or share details of a vehicle you wish to sell.</p></div><div class="feature"><b>₹ Loan assistance</b><p>Ask about all-India loan assistance. Eligibility, terms and approval depend on the finance provider.</p></div><div class="feature"><b>⌖ Based in Meham</b><p>Connect with Grewal Protection Hub in Meham, Haryana, for your car-related enquiry.</p></div></div></div></section>
 <section class="section" id="sell"><div class="wrap split"><div><div class="kicker">Want to sell your car?</div><h2>Get your car noticed.</h2><p class="muted">Share a few details to start a WhatsApp conversation. This demo does not store form submissions.</p><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?auto=format&fit=crop&w=1100&q=85" alt="Car on road"></div><form class="form" id="sellForm"><h3>Sell your car enquiry</h3><p class="muted">Tell us about your vehicle.</p><div class="grid"><div class="field"><label>Your name</label><input name="name" placeholder="Full name" required></div><div class="field"><label>Mobile number</label><input name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="10" pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number" placeholder="10-digit mobile number" required></div><div class="field"><label>Car make & model</label><input name="model" placeholder="e.g. Maruti Swift" required></div><div class="field"><label>Manufacturing year</label><input name="year" placeholder="e.g. 2020" required></div><div class="field full"><label>Expected price</label><input name="price" placeholder="Your expected price"></div></div><button class="btn red" type="submit">Send on WhatsApp ↗</button><p class="formStatus" role="status" aria-live="polite"></p></form></div></section>
@@ -272,7 +278,7 @@ footer .footerBrand{color:#f4e1ba}
 <div class="galleryModal" id="galleryModal" hidden role="dialog" aria-modal="true" aria-label="Vehicle photo gallery">
  <div class="galleryShade" data-close-gallery></div>
  <div class="galleryPanel">
-  <div class="galleryTop"><div><span class="galleryKicker">GREWAL PROTECTION HUB · SAMPLE GALLERY</span><h3 id="galleryTitle">Vehicle photos</h3><p id="galleryCount">Sample image 1 of 4</p></div><button class="galleryClose" type="button" aria-label="Close gallery" data-close-gallery>×</button></div>
+  <div class="galleryTop"><div><span class="galleryKicker">GREWAL PROTECTION HUB · SAMPLE GALLERY</span><h3 id="galleryTitle">Vehicle photos</h3><p id="galleryCount">Front 3/4 view · 1 of 4</p></div><button class="galleryClose" type="button" aria-label="Close gallery" data-close-gallery>×</button></div>
   <div class="galleryStage"><button class="galleryArrow prev" type="button" aria-label="Previous image">‹</button><img id="galleryImage" src="" alt="Sample vehicle view"><button class="galleryArrow next" type="button" aria-label="Next image">›</button></div>
   <div class="galleryBottom"><span>Swipe or use arrows to explore views</span><div class="galleryDots" id="galleryDots"></div></div>
   <p class="galleryDisclaimer">Reference/model images are for presentation only and are not photographs of the exact vehicle offered for sale. Actual vehicle photos, condition and availability must be confirmed with Grewal Protection Hub before publishing live stock.</p><p class="galleryCredit">Model reference imagery: CarWale / CarDekho image sources. Replace with owner-approved photographs before production listings.</p>
@@ -290,17 +296,56 @@ send('sellForm',d=>'Hello Grewal Protection Hub, I want to sell my car.\nName: '
 send('loanForm',d=>'Hello Grewal Protection Hub, I want information about car loan assistance.\nName: '+d.get('name')+'\nMobile: '+d.get('phone')+'\nCity/State: '+d.get('city')+'\nCar: '+(d.get('car')||'Not decided')+'\nMessage: '+(d.get('message')||'Please contact me.'));
 // Accessible swipeable multi-angle sample photo gallery.
 const gallerySets = [
- ["https://static.toiimg.com/thumb/resizemode-4%2Cwidth-1280%2Cheight-720%2Cmsid-81424116/81424116.jpg"],
- ["https://img-ik.cars.co.za/news-site-za/images/2020/11/creta_front_01_1800x1800.jpg?tr=w-1200%2Ch-800"],
- ["https://images.livemint.com/img/2022/09/12/1600x900/Mahindrathar_1662972181662_1662972187979_1662972187979.jpg"],
- ["https://imgd.aeplcdn.com/640X480/vimages/202603/4447569_123995_1_1773835053582.jpg?fit=true&qp=80"],
- ["https://drop.ndtv.com/albums/AUTO/2019-bmw-3-series/1.jpg"],
- ["https://cdn-s3.autocarindia.com/legacy/cdni/ExtraImages/20180621103113_Merc-C-300d-front-action.jpg?q=75&w=728"]
+  [
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/159099/swift-exterior-right-front-three-quarter-108.jpeg?isig=0&q=80",
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/159099/swift-exterior-rear-view-39.jpeg?isig=0&q=80",
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/159099/swift-exterior-left-side-view-8.jpeg?isig=0&q=80",
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/159099/swift-exterior-right-side-view-85.jpeg?isig=0&q=80"
+  ],
+  [
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/53327/hyundai-creta-right-front-three-quarter31.jpeg?q=80&wm=1",
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/53327/hyundai-creta-rear-view32.jpeg?q=80&wm=1",
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/53327/hyundai-creta-left-side-view16.jpeg?q=80&wm=1",
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/53327/hyundai-creta-right-side-view10.jpeg?q=80&wm=1"
+  ],
+  [
+    "https://assets.spinny.com/sp-file-system/public/2026-09-08/5d8f904464904b46908b0135127ec03a/raw/file.JPG",
+    "https://assets.spinny.com/sp-file-system/public/2026-09-08/837bf4c188004993aa592bd61e21cc66/raw/file.JPG",
+    "https://assets.spinny.com/sp-file-system/public/2026-09-08/8c0a690fc11e40839f0490393eb8258d/raw/file.JPG",
+    "https://assets.spinny.com/sp-file-system/public/2026-09-08/e081bcdb0d554c8eb9fad648ecd4b743/raw/file.JPG"
+  ],
+  [
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/129729/tata-nexon-right-front-three-quarter23.jpeg?isig=0&q=80&wm=1",
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/113207/tata-nexon-rear-view9.jpeg?isig=0&q=80&wm=1",
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/106297/left-side-view5.jpeg?isig=0&q=80&wm=1",
+    "https://imgd.aeplcdn.com/310x174/n/cw/ec/113207/tata-nexon-right-side-view1.jpeg?isig=0&q=80&wm=1"
+  ],
+  [
+    "https://www.vehiclesizes.com/img/100727-bmw-3-series-front-led-headlights-dual-kidney-grille-alloy-wheels.jpg",
+    "https://www.vehiclesizes.com/img/100705-bmw-3-series-rear-view-sedan-sleek-taillights-dual-exhaust.jpg",
+    "https://www.vehiclesizes.com/img/100706-bmw-3-series-red-sedan-side-profile-alloy-wheels-view.jpg",
+    "https://www.vehiclesizes.com/img/100701-bmw-3-series-sedan-sideview-aerodynamic-alloywheels.jpg"
+  ],
+  [
+    "https://cdn-s3.autocarindia.com/legacy/cdni/ExtraImages/20180621103113_Merc-C-300d-front-action.jpg?q=75&w=728",
+    "https://img.autocarindia.com/Galleries/20180621110418_Merc-C-300d-rear-static.jpg",
+    "https://img.autocarindia.com/Reviews/Merc-C-300d-side-action.jpg?c=0&w=700",
+    "https://www.autozine.nl/cache/text/slideshow/25849.jpg"
+  ]
 ];
 const galleryModal=document.getElementById('galleryModal'), galleryImage=document.getElementById('galleryImage'), galleryTitle=document.getElementById('galleryTitle'), galleryCount=document.getElementById('galleryCount'), galleryDots=document.getElementById('galleryDots');
 let activeGallery=0,activePhoto=0,lastGalleryTrigger=null,touchStartX=0;
 const galleryNames=['Maruti Swift','Hyundai Creta','Mahindra Thar','Tata Nexon','BMW 3 Series','Mercedes-Benz C-Class'];
-function paintGallery(){const set=gallerySets[activeGallery];galleryImage.src=set[activePhoto];galleryImage.alt=galleryNames[activeGallery]+' '+(activePhoto===0?'front view':'rear or side view')+' reference photo';galleryTitle.textContent=galleryNames[activeGallery];galleryCount.textContent='Verified model reference · '+(activePhoto+1)+' of '+set.length;galleryDots.innerHTML=set.map((_,i)=>'<button type="button" aria-label="Show photo '+(i+1)+'" class="'+(i===activePhoto?'active':'')+'" data-photo="'+i+'"></button>').join('');galleryDots.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{activePhoto=Number(b.dataset.photo);paintGallery()}))}
+const galleryAngleLabels=['Front 3/4','Rear','Left side','Right side'];
+function paintGallery(){
+ const set=gallerySets[activeGallery];
+ galleryImage.src=set[activePhoto];
+ galleryImage.alt=galleryNames[activeGallery]+' · '+galleryAngleLabels[activePhoto]+' view';
+ galleryTitle.textContent=galleryNames[activeGallery];
+ galleryCount.textContent=galleryAngleLabels[activePhoto]+' view · '+(activePhoto+1)+' of '+set.length;
+ galleryDots.innerHTML=set.map((_,i)=>'<button type="button" aria-label="Show '+galleryAngleLabels[i]+' view" class="'+(i===activePhoto?'active':'')+'" data-photo="'+i+'"></button>').join('');
+ galleryDots.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{activePhoto=Number(b.dataset.photo);paintGallery()}));
+}
 function openGallery(index,trigger){activeGallery=index;activePhoto=0;lastGalleryTrigger=trigger;paintGallery();galleryModal.hidden=false;document.body.classList.add('gallery-open');document.querySelector('.galleryClose').focus()}
 function closeGallery(){galleryModal.hidden=true;document.body.classList.remove('gallery-open');if(lastGalleryTrigger)lastGalleryTrigger.focus()}
 function moveGallery(delta){activePhoto=(activePhoto+delta+gallerySets[activeGallery].length)%gallerySets[activeGallery].length;paintGallery()}
@@ -359,22 +404,43 @@ document.querySelectorAll('input[name="phone"]').forEach(input=>{
 });
 
 
-// Auto-rotate sample showroom photos, pausing when a visitor interacts with a card.
-if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
- document.querySelectorAll('.car').forEach((card,index)=>{
-  const image=card.querySelector('.photo img'), photos=gallerySets[index];let current=0;
-  if(!image||!photos||photos.length<2)return;
-  window.setInterval(()=>{
-   if(card.matches(':hover')||card.contains(document.activeElement))return;
-   current=(current+1)%photos.length;
-   image.classList.add('is-changing');
-   window.setTimeout(()=>{image.src=photos[current];image.onload=()=>image.classList.remove('is-changing')},220);
-  },4300+index*170);
+// Rotate every showroom car through its own four exterior angles once per second.
+const cardAnglePositions=gallerySets.map(()=>0);
+document.querySelectorAll('.car').forEach((card,index)=>{
+ const image=card.querySelector('.photo img');
+ const badge=card.querySelector('.angleBadge');
+ const photos=gallerySets[index];
+ if(!image||!photos||photos.length!==4)return;
+ const updateLabel=()=>{
+  const angle=cardAnglePositions[index];
+  image.alt=galleryNames[index]+' · '+galleryAngleLabels[angle]+' view';
+  if(badge)badge.textContent=galleryAngleLabels[angle].toUpperCase();
+ };
+ image.addEventListener('load',()=>{image.classList.remove('is-changing');image.dataset.errorTries='0'});
+ image.addEventListener('error',()=>{
+  const tries=Number(image.dataset.errorTries||0)+1;
+  image.dataset.errorTries=String(tries);
+  if(tries<=photos.length){
+   cardAnglePositions[index]=(cardAnglePositions[index]+1)%photos.length;
+   image.src=photos[cardAnglePositions[index]];
+   updateLabel();
+  }else{
+   image.style.display='none';
+   card.querySelector('.photo').classList.add('imageUnavailable');
+  }
  });
-}
+ updateLabel();
+ window.setInterval(()=>{
+  if(!galleryModal.hidden)return;
+  cardAnglePositions[index]=(cardAnglePositions[index]+1)%photos.length;
+  image.classList.add('is-changing');
+  image.src=photos[cardAnglePositions[index]];
+  updateLabel();
+ },1000);
+});
 let galleryAutoTimer=null;
 const openGalleryBase=openGallery,closeGalleryBase=closeGallery;
-openGallery=function(index,trigger){openGalleryBase(index,trigger);clearInterval(galleryAutoTimer);galleryAutoTimer=setInterval(()=>{if(!galleryModal.hidden)moveGallery(1)},3200)};
+openGallery=function(index,trigger){openGalleryBase(index,trigger);clearInterval(galleryAutoTimer);galleryAutoTimer=setInterval(()=>{if(!galleryModal.hidden)moveGallery(1)},1000)};
 closeGallery=function(){clearInterval(galleryAutoTimer);closeGalleryBase()};
 
 /* Tap any brand logo to view it large, like a profile photo. */
@@ -399,7 +465,7 @@ logoViewer.querySelectorAll('[data-close-logo]').forEach(el=>el.addEventListener
 document.addEventListener('keydown',e=>{if(!logoViewer.hidden&&e.key==='Escape')closeLogoViewer()});
 
 /* Rotate through each actual sample model in the hero, with graceful image fallback. */
-const heroSlides=["https://static.toiimg.com/thumb/resizemode-4%2Cwidth-1280%2Cheight-720%2Cmsid-81424116/81424116.jpg","https://img-ik.cars.co.za/news-site-za/images/2020/11/creta_front_01_1800x1800.jpg?tr=w-1200%2Ch-800","https://images.livemint.com/img/2022/09/12/1600x900/Mahindrathar_1662972181662_1662972187979_1662972187979.jpg","https://imgd.aeplcdn.com/640X480/vimages/202603/4447569_123995_1_1773835053582.jpg?fit=true&qp=80","https://drop.ndtv.com/albums/AUTO/2019-bmw-3-series/1.jpg","https://cdn-s3.autocarindia.com/legacy/cdni/ExtraImages/20180621103113_Merc-C-300d-front-action.jpg?q=75&w=728"];
+const heroSlides=gallerySets.map(set=>set[0]);
 const heroNames=['Maruti Swift','Hyundai Creta','Mahindra Thar','Tata Nexon','BMW 3 Series','Mercedes-Benz C-Class'];
 const heroSlide=document.getElementById('heroSlideshow');
 const heroSlideLabel=document.getElementById('heroSlideLabel');
